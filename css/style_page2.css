@@ -1,0 +1,31 @@
+@import url("style_page1.css");
+h2,
+h3 {
+    text-align: left;
+}
+
+img {
+    width: 250px;
+    margin: 10px;
+}
+
+.p1 {
+    color:lightgreen;
+    font-weight: bold;
+}
+
+.p2 {
+    font-style: italic;
+}
+
+.ls {
+    color:lightgreen;
+}
+
+.img_left {
+    float: left;
+}
+
+.img_right {
+    float: right;
+}

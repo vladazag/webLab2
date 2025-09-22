@@ -1,0 +1,22 @@
+body {
+    /*Колір фону*/
+    background-color:green;
+    /*Колір тексту*/
+    color:darkred;
+}
+
+a {
+    /*Колір посилань*/
+    color:yellow;
+}
+a:hover {
+    color: darkgoldenrod;
+    font-weight: bold;
+}
+
+h1,
+h2,
+h3 {
+    /*Вирівнювання заголовків*/
+    text-align: center;
+}
